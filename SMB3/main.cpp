@@ -1,14 +1,16 @@
 #include <windows.h>
+#include <d3d10.h>
+#include <d3dx10.h>
 
 #include "debug.h"
 #include "Utils.h"
+#include "Game.h"
+#include "GameObject.h"
+#include "AssetIDs.h"
 
 #define WINDOW_CLASS_NAME L"SMB3Window"
 #define MAIN_WINDOW_TITLE L"Super Mario Bros. 3"
-
-#define SCREEN_WIDTH 260
-#define SCREEN_HEIGHT 256
-#define MAX_FRAME_RATE 60
+#define BACKGROUND_COLOR D3DXCOLOR(0.0f, 0.0f, 0.0f, 1.0f)
 
 LRESULT CALLBACK WinProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
 {
@@ -26,10 +28,32 @@ LRESULT CALLBACK WinProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
 
 void Update(DWORD dt)
 {
+	// Scene update will be connected once CScene / CPlayScene are merged on Day 3
 }
 
 void Render()
 {
+	CGame* g = CGame::GetInstance();
+
+	ID3D10Device* pD3DDevice = g->GetDirect3DDevice();
+	IDXGISwapChain* pSwapChain = g->GetSwapChain();
+	ID3D10RenderTargetView* pRenderTargetView = g->GetRenderTargetView();
+	ID3DX10Sprite* spriteHandler = g->GetSpriteHandler();
+
+	if (pD3DDevice == NULL || pSwapChain == NULL || pRenderTargetView == NULL || spriteHandler == NULL)
+		return;
+
+	pD3DDevice->ClearRenderTargetView(pRenderTargetView, BACKGROUND_COLOR);
+
+	spriteHandler->Begin(D3DX10_SPRITE_SORT_TEXTURE);
+
+	FLOAT NewBlendFactor[4] = { 0, 0, 0, 0 };
+	pD3DDevice->OMSetBlendState(g->GetAlphaBlending(), NewBlendFactor, 0xffffffff);
+
+	// Scene render will be connected once CScene / CPlayScene are merged on Day 3
+
+	spriteHandler->End();
+	pSwapChain->Present(1, 0);
 }
 
 HWND CreateGameWindow(HINSTANCE hInstance, int nCmdShow, int ScreenWidth, int ScreenHeight)
@@ -45,7 +69,7 @@ HWND CreateGameWindow(HINSTANCE hInstance, int nCmdShow, int ScreenWidth, int Sc
 	wc.cbWndExtra = 0;
 	wc.hIcon = LoadIcon(NULL, IDI_APPLICATION);
 	wc.hCursor = LoadCursor(NULL, IDC_ARROW);
-	wc.hbrBackground = (HBRUSH)GetStockObject(BLACK_BRUSH);
+	wc.hbrBackground = (HBRUSH)GetStockObject(WHITE_BRUSH);
 	wc.lpszMenuName = NULL;
 	wc.lpszClassName = WINDOW_CLASS_NAME;
 	wc.hIconSm = NULL;
@@ -113,8 +137,11 @@ int Run()
 			if (dt == 0) dt = 1;
 			accumMs -= (double)dt;
 
+			CGame::GetInstance()->ProcessKeyboard();
 			Update(dt);
 			Render();
+
+			CGame::GetInstance()->SwitchScene();
 		}
 		else
 		{
@@ -138,9 +165,12 @@ int WINAPI WinMain(
 	if (!hWnd) return 0;
 
 	SetDebugWindow(hWnd);
-	SetWindowPos(hWnd, 0, 0, 0, SCREEN_WIDTH * 2, SCREEN_HEIGHT * 2, SWP_NOMOVE | SWP_NOOWNERZORDER | SWP_NOZORDER);
 
-	DebugOut(L"[INFO] Day 1 SMB3 scaffold initialized\n");
+	LPGAME game = CGame::GetInstance();
+	game->Init(hWnd, hInstance);
+	game->InitKeyboard();
+
+	SetWindowPos(hWnd, 0, 0, 0, SCREEN_WIDTH * 2, SCREEN_HEIGHT * 2, SWP_NOMOVE | SWP_NOOWNERZORDER | SWP_NOZORDER);
 
 	Run();
 
