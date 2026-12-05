@@ -85,7 +85,7 @@ HWND CreateGameWindow(HINSTANCE hInstance, int nCmdShow, int ScreenWidth, int Sc
 		ScreenWidth,
 		ScreenHeight,
 		NULL,
-		NULL,
+		NULL,	
 		hInstance,
 		NULL);
 

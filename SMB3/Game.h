@@ -11,10 +11,8 @@ using namespace std;
 #define DIRECTINPUT_VERSION 0x0800
 #include <dinput.h>
 
+#include "Texture.h"
 #include "KeyEventHandler.h"
-
-class CTexture;
-typedef CTexture* LPTEXTURE;
 
 class CScene;
 typedef CScene* LPSCENE;
