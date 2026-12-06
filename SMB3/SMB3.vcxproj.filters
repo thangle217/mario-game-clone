@@ -81,6 +81,12 @@
     <ClInclude Include="Camera.h">
       <Filter>Header Files\Core</Filter>
     </ClInclude>
+    <ClInclude Include="Collision.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="DataBinding.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
     <ClInclude Include="debug.h">
       <Filter>Header Files\Core</Filter>
     </ClInclude>
@@ -129,6 +135,12 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Camera.cpp">
+      <Filter>Source Files\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Collision.cpp">
+      <Filter>Source Files\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="DataBinding.cpp">
       <Filter>Source Files\Core</Filter>
     </ClCompile>
     <ClCompile Include="debug.cpp">
