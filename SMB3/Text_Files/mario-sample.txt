@@ -1,0 +1,44 @@
+[SETTINGS]
+start	4
+
+#id	type	file
+# type: 0: intro, 1: play scene 
+#remember mario_trans, ...
+#Why having 2 id same file and trash sceneID 0	0 ? => See function SwitchScene() at file Game.cpp
+[SCENES]
+0 	0 	intro.txt
+1	1	Text_Files\Scene1-1.txt
+2	2	Text_Files\WorldMap1.txt
+3	2	Text_Files\WorldMap1.txt
+4	3	Text_Files\Intro.txt
+
+# id	file 
+[TEXTURES]
+-100	textures\bbox.png
+255	textures\Black_Screen.jpg
+0	textures\mario_trans.png
+10	textures\enemies_transparent.png
+15	textures\enemies_transparent_3.png
+20	textures\misc_transparent.png
+25	textures\misc.png
+30	textures\misc_2.png
+35	textures\misc_3.png
+40	Game_Maps\Tileset-Map1_1.png
+50	Game_Maps\Tileset_2.png
+60	textures\Effect_Collision.png
+70	textures\mario (1).png
+80	textures\holding.png
+90	textures\ItemCard.png
+100	textures\Hud.png
+110	textures\Hud_2.png
+115	Game_Maps\Tileset-World_1.png
+131	textures\World1_Tileset.png
+132	textures\World1_Tileset_Right.png
+133	textures\Hud_Start & Hud_End.png
+315	textures\Intro.png
+198	textures\Intro_2.png
+200	textures\holding3.png
+201	textures\holding4.png
+202	textures\holding5.png
+
+#Why 70? -> Sitting animation in texture 0 has some problem so i use this instead
