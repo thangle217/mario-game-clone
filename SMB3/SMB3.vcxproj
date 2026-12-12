@@ -150,6 +150,25 @@
     <ClInclude Include="Texture.h" />
     <ClInclude Include="Textures.h" />
     <ClInclude Include="Utils.h" />
+      <ClInclude Include="Platform.h" />
+    <ClInclude Include="ColorPlatform.h" />
+    <ClInclude Include="Brick.h" />
+    <ClInclude Include="QuestionBrick.h" />
+    <ClInclude Include="Tube.h" />
+    <ClInclude Include="Portal.h" />
+    <ClInclude Include="Flower.h" />
+    <ClInclude Include="FireBullet.h" />
+    <ClInclude Include="Switch.h" />
+    <ClInclude Include="BrickPiece.h" />
+    <ClInclude Include="Effect.h" />
+    <ClInclude Include="EffectCollision.h" />
+    <ClInclude Include="EffectScore.h" />
+    <ClInclude Include="MarioNPC.h" />
+    <ClInclude Include="LuigiNPC.h" />
+    <ClInclude Include="StarIntro.h" />
+    <ClInclude Include="NB3Intro.h" />
+    <ClInclude Include="BigBushIntro.h" />
+    <ClInclude Include="Mario.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Animation.cpp" />
@@ -167,6 +186,23 @@
     <ClCompile Include="Sprites.cpp" />
     <ClCompile Include="Textures.cpp" />
     <ClCompile Include="Utils.cpp" />
+      <ClCompile Include="Platform.cpp" />
+    <ClCompile Include="ColorPlatform.cpp" />
+    <ClCompile Include="Brick.cpp" />
+    <ClCompile Include="QuestionBrick.cpp" />
+    <ClCompile Include="Tube.cpp" />
+    <ClCompile Include="Portal.cpp" />
+    <ClCompile Include="Flower.cpp" />
+    <ClCompile Include="FireBullet.cpp" />
+    <ClCompile Include="Switch.cpp" />
+    <ClCompile Include="BrickPiece.cpp" />
+    <ClCompile Include="Effect.cpp" />
+    <ClCompile Include="EffectCollision.cpp" />
+    <ClCompile Include="EffectScore.cpp" />
+    <ClCompile Include="MarioNPC.cpp" />
+    <ClCompile Include="LuigiNPC.cpp" />
+    <ClCompile Include="StarIntro.cpp" />
+    <ClCompile Include="MarioUpdate.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
