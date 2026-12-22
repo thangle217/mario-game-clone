@@ -289,6 +289,12 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Hud.h"><Filter>Header Files\Scenes</Filter></ClInclude>
+    <ClCompile Include="Hud.cpp"><Filter>Source Files\Scenes</Filter></ClCompile>
+    <ClInclude Include="BlackScreen.h"><Filter>Header Files\Scenes</Filter></ClInclude>
+    <ClCompile Include="BlackScreen.cpp"><Filter>Source Files\Scenes</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
 </Project>
