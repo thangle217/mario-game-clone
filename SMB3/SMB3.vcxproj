@@ -205,6 +205,12 @@
     <ClCompile Include="MarioUpdate.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Hud.h" />
+    <ClCompile Include="Hud.cpp" />
+    <ClInclude Include="BlackScreen.h" />
+    <ClCompile Include="BlackScreen.cpp" />
+  </ItemGroup>
+  <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
