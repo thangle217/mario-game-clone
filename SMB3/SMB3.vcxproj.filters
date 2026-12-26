@@ -129,6 +129,9 @@
     <ClInclude Include="PlayScene.h">
       <Filter>Header Files\Scenes</Filter>
     </ClInclude>
+    <ClInclude Include="SampleKeyEventHandler.h">
+      <Filter>Header Files\Scenes</Filter>
+    </ClInclude>
     <ClInclude Include="Scene.h">
       <Filter>Header Files\Scenes</Filter>
     </ClInclude>
@@ -239,6 +242,9 @@
     <ClCompile Include="PlayScene.cpp">
       <Filter>Source Files\Scenes</Filter>
     </ClCompile>
+    <ClCompile Include="SampleKeyEventHandler.cpp">
+      <Filter>Source Files\Scenes</Filter>
+    </ClCompile>
       <ClCompile Include="Platform.cpp">
       <Filter>Source Files\Entities\World</Filter>
     </ClCompile>
@@ -291,6 +297,9 @@
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
     <ClCompile Include="MarioState.cpp">
+      <Filter>Source Files\Entities\Mario</Filter>
+    </ClCompile>
+    <ClCompile Include="MarioRender.cpp">
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
     <ClCompile Include="MarioUpdate.cpp">
