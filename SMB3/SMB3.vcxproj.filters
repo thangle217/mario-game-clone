@@ -314,6 +314,9 @@
     <ClCompile Include="MarioUpdate.cpp">
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
+    <ClCompile Include="MarioCollision.cpp">
+      <Filter>Source Files\Entities\Mario</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Hud.h"><Filter>Header Files\Scenes</Filter></ClInclude>
