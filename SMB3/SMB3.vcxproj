@@ -144,6 +144,7 @@
     <ClInclude Include="GameObject.h" />
     <ClInclude Include="KeyEventHandler.h" />
     <ClInclude Include="PlayScene.h" />
+    <ClInclude Include="SampleKeyEventHandler.h" />
     <ClInclude Include="Scene.h" />
     <ClInclude Include="Sprite.h" />
     <ClInclude Include="Sprites.h" />
@@ -183,6 +184,7 @@
     <ClCompile Include="GameObject.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="PlayScene.cpp" />
+    <ClCompile Include="SampleKeyEventHandler.cpp" />
     <ClCompile Include="Sprite.cpp" />
     <ClCompile Include="Sprites.cpp" />
     <ClCompile Include="Textures.cpp" />
@@ -205,6 +207,7 @@
     <ClCompile Include="StarIntro.cpp" />
     <ClCompile Include="Mario.cpp" />
     <ClCompile Include="MarioState.cpp" />
+    <ClCompile Include="MarioRender.cpp" />
     <ClCompile Include="MarioUpdate.cpp" />
   </ItemGroup>
   <ItemGroup>

@@ -3,6 +3,7 @@
 #include <iostream>
 
 #include "PlayScene.h"
+#include "SampleKeyEventHandler.h"
 #include "AssetIDs.h"
 #include "Utils.h"
 #include "Textures.h"
@@ -19,8 +20,7 @@ CPlayScene::CPlayScene(int id, LPCWSTR filePath) :
 	CScene(id, filePath)
 {
 	player = NULL;
-	// CSampleKeyHandler will be attached once input handler is implemented on Day 5.
-	key_handler = NULL;
+	key_handler = new CSampleKeyHandler(this);
 	timer_start = GetTickCount64();
 	IsWait = false;
 	init = 0;
