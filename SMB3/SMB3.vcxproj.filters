@@ -189,6 +189,9 @@
     <ClInclude Include="Mario.h">
       <Filter>Header Files\Entities\Mario</Filter>
     </ClInclude>
+    <ClInclude Include="MarioAssetIDs.h">
+      <Filter>Header Files\Entities\Mario</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Camera.cpp">
@@ -283,6 +286,12 @@
     </ClCompile>
     <ClCompile Include="StarIntro.cpp">
       <Filter>Source Files\Intro</Filter>
+    </ClCompile>
+    <ClCompile Include="Mario.cpp">
+      <Filter>Source Files\Entities\Mario</Filter>
+    </ClCompile>
+    <ClCompile Include="MarioState.cpp">
+      <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
     <ClCompile Include="MarioUpdate.cpp">
       <Filter>Source Files\Entities\Mario</Filter>

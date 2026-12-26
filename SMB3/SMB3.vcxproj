@@ -169,6 +169,7 @@
     <ClInclude Include="NB3Intro.h" />
     <ClInclude Include="BigBushIntro.h" />
     <ClInclude Include="Mario.h" />
+    <ClInclude Include="MarioAssetIDs.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Animation.cpp" />
@@ -202,6 +203,8 @@
     <ClCompile Include="MarioNPC.cpp" />
     <ClCompile Include="LuigiNPC.cpp" />
     <ClCompile Include="StarIntro.cpp" />
+    <ClCompile Include="Mario.cpp" />
+    <ClCompile Include="MarioState.cpp" />
     <ClCompile Include="MarioUpdate.cpp" />
   </ItemGroup>
   <ItemGroup>
