@@ -156,6 +156,12 @@
     <ClInclude Include="FireBullet.h">
       <Filter>Header Files\Entities\Enemies</Filter>
     </ClInclude>
+    <ClInclude Include="Goomba.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="GoombaAssetIDs.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
     <ClInclude Include="Switch.h">
       <Filter>Header Files\Entities\Items</Filter>
     </ClInclude>
@@ -261,6 +267,9 @@
       <Filter>Source Files\Entities\Enemies</Filter>
     </ClCompile>
     <ClCompile Include="FireBullet.cpp">
+      <Filter>Source Files\Entities\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Goomba.cpp">
       <Filter>Source Files\Entities\Enemies</Filter>
     </ClCompile>
     <ClCompile Include="Switch.cpp">

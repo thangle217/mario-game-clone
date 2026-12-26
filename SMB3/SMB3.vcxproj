@@ -158,6 +158,8 @@
     <ClInclude Include="Portal.h" />
     <ClInclude Include="Flower.h" />
     <ClInclude Include="FireBullet.h" />
+    <ClInclude Include="Goomba.h" />
+    <ClInclude Include="GoombaAssetIDs.h" />
     <ClInclude Include="Switch.h" />
     <ClInclude Include="BrickPiece.h" />
     <ClInclude Include="Effect.h" />
@@ -195,6 +197,7 @@
     <ClCompile Include="Portal.cpp" />
     <ClCompile Include="Flower.cpp" />
     <ClCompile Include="FireBullet.cpp" />
+    <ClCompile Include="Goomba.cpp" />
     <ClCompile Include="Switch.cpp" />
     <ClCompile Include="BrickPiece.cpp" />
     <ClCompile Include="Effect.cpp" />
