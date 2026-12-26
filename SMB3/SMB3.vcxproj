@@ -212,6 +212,7 @@
     <ClCompile Include="MarioState.cpp" />
     <ClCompile Include="MarioRender.cpp" />
     <ClCompile Include="MarioUpdate.cpp" />
+    <ClCompile Include="MarioCollision.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Hud.h" />
