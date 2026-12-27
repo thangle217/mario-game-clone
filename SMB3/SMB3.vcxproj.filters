@@ -171,6 +171,18 @@
     <ClInclude Include="GoombaAssetIDs.h">
       <Filter>Header Files\Entities\Enemies</Filter>
     </ClInclude>
+    <ClInclude Include="GhostObject.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Head.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Koopa.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="KoopaAssetIDs.h">
+      <Filter>Header Files\Entities\Enemies</Filter>
+    </ClInclude>
     <ClInclude Include="Switch.h">
       <Filter>Header Files\Entities\Items</Filter>
     </ClInclude>
@@ -205,6 +217,9 @@
       <Filter>Header Files\Entities\Mario</Filter>
     </ClInclude>
     <ClInclude Include="MarioAssetIDs.h">
+      <Filter>Header Files\Entities\Mario</Filter>
+    </ClInclude>
+    <ClInclude Include="Tail.h">
       <Filter>Header Files\Entities\Mario</Filter>
     </ClInclude>
   </ItemGroup>
@@ -290,6 +305,12 @@
     <ClCompile Include="Goomba.cpp">
       <Filter>Source Files\Entities\Enemies</Filter>
     </ClCompile>
+    <ClCompile Include="Head.cpp">
+      <Filter>Source Files\Entities\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Koopa.cpp">
+      <Filter>Source Files\Entities\Enemies</Filter>
+    </ClCompile>
     <ClCompile Include="Switch.cpp">
       <Filter>Source Files\Entities\Items</Filter>
     </ClCompile>
@@ -327,6 +348,9 @@
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
     <ClCompile Include="MarioCollision.cpp">
+      <Filter>Source Files\Entities\Mario</Filter>
+    </ClCompile>
+    <ClCompile Include="Tail.cpp">
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
   </ItemGroup>
