@@ -123,7 +123,13 @@
     <ClInclude Include="Textures.h">
       <Filter>Header Files\Graphics</Filter>
     </ClInclude>
+    <ClInclude Include="BlackScreen.h">
+      <Filter>Header Files\Scenes</Filter>
+    </ClInclude>
     <ClInclude Include="GameMap.h">
+      <Filter>Header Files\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Hud.h">
       <Filter>Header Files\Scenes</Filter>
     </ClInclude>
     <ClInclude Include="PlayScene.h">
@@ -135,7 +141,7 @@
     <ClInclude Include="Scene.h">
       <Filter>Header Files\Scenes</Filter>
     </ClInclude>
-      <ClInclude Include="Platform.h">
+    <ClInclude Include="Platform.h">
       <Filter>Header Files\Entities\World</Filter>
     </ClInclude>
     <ClInclude Include="ColorPlatform.h">
@@ -242,7 +248,13 @@
     <ClCompile Include="Textures.cpp">
       <Filter>Source Files\Graphics</Filter>
     </ClCompile>
+    <ClCompile Include="BlackScreen.cpp">
+      <Filter>Source Files\Scenes</Filter>
+    </ClCompile>
     <ClCompile Include="GameMap.cpp">
+      <Filter>Source Files\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Hud.cpp">
       <Filter>Source Files\Scenes</Filter>
     </ClCompile>
     <ClCompile Include="PlayScene.cpp">
@@ -251,7 +263,7 @@
     <ClCompile Include="SampleKeyEventHandler.cpp">
       <Filter>Source Files\Scenes</Filter>
     </ClCompile>
-      <ClCompile Include="Platform.cpp">
+    <ClCompile Include="Platform.cpp">
       <Filter>Source Files\Entities\World</Filter>
     </ClCompile>
     <ClCompile Include="ColorPlatform.cpp">
@@ -317,12 +329,6 @@
     <ClCompile Include="MarioCollision.cpp">
       <Filter>Source Files\Entities\Mario</Filter>
     </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="Hud.h"><Filter>Header Files\Scenes</Filter></ClInclude>
-    <ClCompile Include="Hud.cpp"><Filter>Source Files\Scenes</Filter></ClCompile>
-    <ClInclude Include="BlackScreen.h"><Filter>Header Files\Scenes</Filter></ClInclude>
-    <ClCompile Include="BlackScreen.cpp"><Filter>Source Files\Scenes</Filter></ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
