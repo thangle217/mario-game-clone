@@ -161,6 +161,11 @@
     <ClInclude Include="FireBullet.h" />
     <ClInclude Include="Goomba.h" />
     <ClInclude Include="GoombaAssetIDs.h" />
+    <ClInclude Include="GhostObject.h" />
+    <ClInclude Include="Head.h" />
+    <ClInclude Include="Koopa.h" />
+    <ClInclude Include="KoopaAssetIDs.h" />
+    <ClInclude Include="Tail.h" />
     <ClInclude Include="Switch.h" />
     <ClInclude Include="BrickPiece.h" />
     <ClInclude Include="Effect.h" />
@@ -200,6 +205,9 @@
     <ClCompile Include="Flower.cpp" />
     <ClCompile Include="FireBullet.cpp" />
     <ClCompile Include="Goomba.cpp" />
+    <ClCompile Include="Head.cpp" />
+    <ClCompile Include="Koopa.cpp" />
+    <ClCompile Include="Tail.cpp" />
     <ClCompile Include="Switch.cpp" />
     <ClCompile Include="BrickPiece.cpp" />
     <ClCompile Include="Effect.cpp" />
