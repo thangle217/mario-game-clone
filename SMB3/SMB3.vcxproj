@@ -178,6 +178,10 @@
     <ClInclude Include="BigBushIntro.h" />
     <ClInclude Include="Mario.h" />
     <ClInclude Include="MarioAssetIDs.h" />
+    <ClInclude Include="Coin.h" />
+    <ClInclude Include="Mushroom.h" />
+    <ClInclude Include="Leaf.h" />
+    <ClInclude Include="Card.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Animation.cpp" />
@@ -221,6 +225,10 @@
     <ClCompile Include="MarioRender.cpp" />
     <ClCompile Include="MarioUpdate.cpp" />
     <ClCompile Include="MarioCollision.cpp" />
+    <ClCompile Include="Coin.cpp" />
+    <ClCompile Include="Mushroom.cpp" />
+    <ClCompile Include="Leaf.cpp" />
+    <ClCompile Include="Card.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Hud.h" />

@@ -198,6 +198,18 @@
     <ClInclude Include="EffectScore.h">
       <Filter>Header Files\Entities\Items</Filter>
     </ClInclude>
+    <ClInclude Include="Coin.h">
+      <Filter>Header Files\Entities\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Mushroom.h">
+      <Filter>Header Files\Entities\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Leaf.h">
+      <Filter>Header Files\Entities\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Card.h">
+      <Filter>Header Files\Entities\Items</Filter>
+    </ClInclude>
     <ClInclude Include="MarioNPC.h">
       <Filter>Header Files\Intro</Filter>
     </ClInclude>
@@ -324,6 +336,18 @@
       <Filter>Source Files\Entities\Items</Filter>
     </ClCompile>
     <ClCompile Include="EffectScore.cpp">
+      <Filter>Source Files\Entities\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Coin.cpp">
+      <Filter>Source Files\Entities\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Mushroom.cpp">
+      <Filter>Source Files\Entities\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Leaf.cpp">
+      <Filter>Source Files\Entities\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Card.cpp">
       <Filter>Source Files\Entities\Items</Filter>
     </ClCompile>
     <ClCompile Include="MarioNPC.cpp">
