@@ -234,6 +234,15 @@
     <ClInclude Include="Tail.h">
       <Filter>Header Files\Entities\Mario</Filter>
     </ClInclude>
+    <ClInclude Include="Grass.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldKeyHandler.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldPlayScene.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Camera.cpp">
@@ -376,6 +385,12 @@
     </ClCompile>
     <ClCompile Include="Tail.cpp">
       <Filter>Source Files\Entities\Mario</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldKeyHandler.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldPlayScene.cpp">
+      <Filter>Source Files\WorldMap</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
