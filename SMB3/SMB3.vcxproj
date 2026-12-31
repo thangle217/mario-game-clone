@@ -185,6 +185,11 @@
     <ClInclude Include="Grass.h" />
     <ClInclude Include="WorldKeyHandler.h" />
     <ClInclude Include="WorldPlayScene.h" />
+    <ClInclude Include="BlockPoint.h" />
+    <ClInclude Include="Entrance.h" />
+    <ClInclude Include="GateKeeper.h" />
+    <ClInclude Include="MarioWorld.h" />
+    <ClInclude Include="RedArrow.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Animation.cpp" />
@@ -234,6 +239,11 @@
     <ClCompile Include="Card.cpp" />
     <ClCompile Include="WorldKeyHandler.cpp" />
     <ClCompile Include="WorldPlayScene.cpp" />
+    <ClCompile Include="BlockPoint.cpp" />
+    <ClCompile Include="Entrance.cpp" />
+    <ClCompile Include="GateKeeper.cpp" />
+    <ClCompile Include="MarioWorld.cpp" />
+    <ClCompile Include="RedArrow.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Hud.h" />
