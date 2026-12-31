@@ -5,6 +5,11 @@
 #include "AssetIDs.h"
 #include "WorldPlayScene.h"
 #include "WorldKeyHandler.h"
+#include "MarioWorld.h"
+#include "Entrance.h"
+#include "BlockPoint.h"
+#include "GateKeeper.h"
+#include "RedArrow.h"
 #include "Grass.h"
 #include "Utils.h"
 #include "Textures.h"
@@ -152,11 +157,43 @@ void CWorldPlayScene::_ParseSection_OBJECTS(string line)
 		obj = new CGrass(x, y, isHelp);
 		break;
 	}
-	// World Map player & NPC actors are integrated in Merge #2 (feat/worldmap-player-npc).
 	case OBJECT_TYPE_MARIO_AT_WORLD_MAP:
+		if (player != NULL)
+		{
+			DebugOut(L"[ERROR] MARIO object was created before!\n");
+			return;
+		}
+		obj = new CMarioWorld(x, y);
+		player = obj;
+		DebugOut(L"[INFO] Player object has been created!\n");
+		break;
+
 	case OBJECT_TYPE_ENTRANCE:
+	{
+		if (tokens.size() < 9) return;
+		int type = atoi(tokens[3].c_str());
+		int scene_id = atoi(tokens[4].c_str());
+		float l = (float)atoi(tokens[5].c_str());
+		float t = (float)atoi(tokens[6].c_str());
+		float r = (float)atoi(tokens[7].c_str());
+		float b = (float)atoi(tokens[8].c_str());
+		obj = new CEntrance(x, y, type, scene_id, l, t, r, b);
+		break;
+	}
+
 	case OBJECT_TYPE_BLOCK_POINT:
+	{
+		if (tokens.size() < 7) return;
+		float l = (float)atoi(tokens[3].c_str());
+		float t = (float)atoi(tokens[4].c_str());
+		float r = (float)atoi(tokens[5].c_str());
+		float b = (float)atoi(tokens[6].c_str());
+		obj = new CBlockPoint(x, y, l, t, r, b);
+		break;
+	}
+
 	case OBJECT_TYPE_GATE_KEEPER:
+		obj = new CGateKeeper(x, y);
 		break;
 
 	default:
@@ -270,7 +307,7 @@ void CWorldPlayScene::Update(DWORD dt)
 
 	if (!initArrowPos)
 	{
-		// TODO (Merge #2 - feat/worldmap-player-npc): CRedArrow::GetInstance()->Update();
+		CRedArrow::GetInstance()->Update();
 		initArrowPos = 1;
 	}
 
@@ -279,10 +316,11 @@ void CWorldPlayScene::Update(DWORD dt)
 
 	CBlackScreen::GetInstance()->Update();
 
-	// TODO (Merge #2 - feat/worldmap-player-npc):
-	// Update CMarioWorld (SetAtW(1)) and sync CMario::SetIsAtMainWorld(0)
-	if (player != NULL)
-		InitializePositionAtWorld(player);
+	if (CMarioWorld* mario_world = dynamic_cast<CMarioWorld*>(player))
+	{
+		mario_world->SetAtW(1);
+		InitializePositionAtWorld(mario_world);
+	}
 
 	vector<LPGAMEOBJECT> coObjects;
 	for (size_t i = 1; i < objects.size(); i++)
@@ -315,8 +353,10 @@ void CWorldPlayScene::Render()
 	{
 		CBlackScreen::GetInstance()->Render();
 	}
-	// TODO (Merge #2 - feat/worldmap-player-npc):
-	// if (current_HP < 0) CRedArrow::GetInstance()->Render();
+	if (current_HP < 0)
+	{
+		CRedArrow::GetInstance()->Render();
+	}
 }
 
 void CWorldPlayScene::Unload()

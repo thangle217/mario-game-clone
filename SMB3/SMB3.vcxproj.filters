@@ -243,6 +243,21 @@
     <ClInclude Include="WorldPlayScene.h">
       <Filter>Header Files\WorldMap</Filter>
     </ClInclude>
+    <ClInclude Include="BlockPoint.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Entrance.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="GateKeeper.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="MarioWorld.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="RedArrow.h">
+      <Filter>Header Files\WorldMap</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Camera.cpp">
@@ -390,6 +405,21 @@
       <Filter>Source Files\WorldMap</Filter>
     </ClCompile>
     <ClCompile Include="WorldPlayScene.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="BlockPoint.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Entrance.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="GateKeeper.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="MarioWorld.cpp">
+      <Filter>Source Files\WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="RedArrow.cpp">
       <Filter>Source Files\WorldMap</Filter>
     </ClCompile>
   </ItemGroup>
